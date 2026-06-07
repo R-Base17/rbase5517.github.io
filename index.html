@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://rbase5517-coder.github.io">
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231a6fba'/><text y='72' x='50' text-anchor='middle' font-size='60' font-family='Arial Black' fill='white'>R</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d1a2e'/><text y='68' x='18' font-size='58' font-family='Arial Black' font-weight='900' fill='white'>R</text><rect x='18' y='76' width='64' height='5' rx='2.5' fill='%2300d4aa'/></svg>">
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -123,16 +123,7 @@
 
     .hero-content { position: relative; z-index: 1; max-width: 700px; }
 
-    .logo-badge {
-      width: 72px; height: 72px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, var(--blue), var(--teal));
-      display: flex; align-items: center; justify-content: center;
-      font-family: 'Orbitron', sans-serif;
-      font-size: 2rem; font-weight: 900; color: white;
-      margin: 0 auto 24px;
-      box-shadow: 0 0 40px rgba(0,212,170,0.35);
-    }
+    .logo-badge { margin: 0 auto 24px; display: flex; justify-content: center; }
 
     .hero h1 {
       font-family: 'Orbitron', sans-serif;
@@ -524,7 +515,19 @@
 <section id="home">
   <div class="hero-bg"></div>
   <div class="hero-content">
-    <div class="logo-badge">R</div>
+    <div class="logo-badge">
+      <svg width="80" height="80" viewBox="0 0 64 64">
+        <defs>
+          <linearGradient id="logo-line" x1="0" y1="0" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1a6fba"/>
+            <stop offset="100%" stop-color="#00d4aa"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="16" fill="#0d1a2e"/>
+        <text x="12" y="42" font-family="Arial Black, sans-serif" font-size="34" font-weight="900" fill="white">R</text>
+        <rect x="12" y="48" width="40" height="3" rx="1.5" fill="url(#logo-line)"/>
+      </svg>
+    </div>
     <h1>R BASE</h1>
     <p class="hero-catchcopy">Build Better Workflows.</p>
     <p class="hero-sub">
